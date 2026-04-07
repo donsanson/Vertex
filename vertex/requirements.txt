@@ -1,0 +1,17 @@
+langchain==0.3.14
+langchain-core==0.3.29
+langchain-groq==0.2.3
+langchain-huggingface==0.1.2
+langchain-community==0.3.14
+langchain-text-splitters==0.3.4
+langgraph==0.2.60
+faiss-cpu==1.9.0.post1
+yfinance==0.2.36
+tavily-python==0.3.3
+sec-edgar-downloader==5.0.2
+beautifulsoup4==4.12.3
+streamlit==1.41.1
+python-dotenv==1.0.1
+sentence-transformers==3.3.1
+mcp==1.0.0
+pandas==2.2.0
